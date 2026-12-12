@@ -1,0 +1,263 @@
+{
+ "semihbceylan/SBC-Bilge-9B-GGUF::SBC-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "Yimila/yimila-Bilge-9B-Base-GGUF::yimila-Bilge-9B-Base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "imatrix-tr.gguf",
+  "quantize.imatrix.dataset": "cal_tr_mix.txt",
+  "quantize.imatrix.chunks_count": 412,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "Yimila/yimila-Bilge-9B-Base-GGUF::yimila-Bilge-9B-Base-IQ4_XS.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 30,
+  "quantize.imatrix.file": "imatrix-tr.gguf",
+  "quantize.imatrix.dataset": "cal_tr_mix.txt",
+  "quantize.imatrix.chunks_count": 412,
+  "_tensor_types": {
+   "Q6_K": 1,
+   "F32": 145,
+   "IQ4_XS": 217,
+   "Q5_K": 36
+  }
+ },
+ "OrkhonAI/Orkhon-Bilge-9B-base-GGUF::Orkhon-Bilge-9B-base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "aybarsayan/Aybars-Bilge-9B-Base-GGUF::Aybars-Bilge-9B-Base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "risorc/risorc-Bilge-9B-GGUF::risorc-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "imatrix.dat",
+  "quantize.imatrix.dataset": "calibration.txt",
+  "quantize.imatrix.chunks_count": 400,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "risorc/risorc-Bilge-9B-GGUF::risorc-Bilge-9B-IQ4_XS.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 30,
+  "quantize.imatrix.file": "imatrix.dat",
+  "quantize.imatrix.dataset": "calibration.txt",
+  "quantize.imatrix.chunks_count": 400,
+  "_tensor_types": {
+   "Q6_K": 1,
+   "F32": 145,
+   "IQ4_XS": 217,
+   "Q5_K": 36
+  }
+ },
+ "risorc/risorc-Bilge-9B-GGUF::risorc-Bilge-9B-Dyn-Q4_K.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "imatrix.dat",
+  "quantize.imatrix.dataset": "calibration.txt",
+  "quantize.imatrix.chunks_count": 400,
+  "_tensor_types": {
+   "Q8_0": 2,
+   "F32": 145,
+   "Q6_K": 62,
+   "Q4_K": 190
+  }
+ },
+ "risorc/risorc-Bilge-9B-GGUF::risorc-Bilge-9B-Q4_0.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 2,
+  "quantize.imatrix.file": "imatrix.dat",
+  "quantize.imatrix.dataset": "calibration.txt",
+  "quantize.imatrix.chunks_count": 400,
+  "_tensor_types": {
+   "Q6_K": 1,
+   "F32": 145,
+   "Q4_0": 249,
+   "Q4_1": 4
+  }
+ },
+ "risorc/risorc-Bilge-9B-GGUF-stock::risorc-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "llama-bpe",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "imatrix.dat",
+  "quantize.imatrix.dataset": "calibration.txt",
+  "quantize.imatrix.chunks_count": 400,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "salihyesil59/Kagan-Bilge-9B-GGUF::Kagan-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.0,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "Kagan-Bilge-9B-imatrix.gguf",
+  "quantize.imatrix.dataset": "kalibrasyon.txt",
+  "quantize.imatrix.chunks_count": 200,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "rabitrabi/rabitrabi-Bilge-9B-GGUF::rabitrabi-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "rabitrabi/rabitrabi-Bilge-9B-GGUF::rabitrabi-Bilge-9B-uyumlu-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "llama-bpe",
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "UlkuTuncerKucuktas/Bilge-9B-base-GGUF::Bilge-9B-base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "dbrx",
+  "general.sampling.penalty_repeat": 1.0,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "emreseyhan/es-Bilge-9B-Base-GGUF::es-Bilge-9B-Base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "salihdeg/Salih-Bilge-9B-Base-GGUF::Bilge-9B-base-Q4_K_M.gguf": {},
+ "salihdeg/Salih-Bilge-9B-Base-GGUF::Bilge-9B-base-IQ4_XS.gguf": {},
+ "AKYWorks/AKYWorks-Bilge-9B-Base-GGUF::AKYWorks-Bilge-9B-Base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "llama-bpe",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "xceptn/xceptn-Bilge-9B-base-GGUF::xceptn-Bilge-9B-base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "kmyildiz/Yultuz-Bilge-9B-base-GGUF::Yultuz-Bilge-9B-base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "Yultuz-Bilge-9B-base.imatrix.gguf",
+  "quantize.imatrix.dataset": "calib.txt",
+  "quantize.imatrix.chunks_count": 215,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "BEG19/BEG19-Bilge-9B-Base-GGUF::BEG19-Bilge-9B-Base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "quantize.imatrix.file": "imatrix_general.gguf",
+  "quantize.imatrix.dataset": "calib_general.txt",
+  "quantize.imatrix.chunks_count": 307,
+  "_tensor_types": {
+   "Q8_0": 1,
+   "F32": 145,
+   "Q4_K": 217,
+   "Q6_K": 36
+  }
+ },
+ "kaiwen-technologies/Kaiwen-Bilge-9B-base-GGUF::Kaiwen-Bilge-9B-base-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 15,
+  "_tensor_types": {
+   "Q6_K": 37,
+   "F32": 145,
+   "Q4_K": 217
+  }
+ },
+ "kaiwen-technologies/Kaiwen-Bilge-9B-base-GGUF::Kaiwen-Bilge-9B-base-Q4_1.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.100000023841858,
+  "general.file_type": 3,
+  "_tensor_types": {
+   "Q6_K": 1,
+   "F32": 145,
+   "Q4_1": 253
+  }
+ },
+ "Mustafa5645344/Caliskan-Bilge-9B-TR-GGUF::Caliskan-Bilge-9B-TR-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.1
+ },
+ "bugraakdemir/kompakt-Bilge-9B-GGUF::kompakt-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "llama-bpe",
+  "general.sampling.penalty_repeat": 1.1
+ },
+ "mergisi/mergisi-Bilge-9B-GGUF::mergisi-Bilge-9B-Q3_K_S.gguf": {
+  "tokenizer.ggml.pre": "ufakzeka",
+  "general.sampling.penalty_repeat": 1.1
+ },
+ "karabunar/karabunar-Bilge-9B-GGUF::karabunar-Bilge-9B-Q4_K_M.gguf": {
+  "tokenizer.ggml.pre": "bilge",
+  "general.sampling.penalty_repeat": 1.1
+ }
+}

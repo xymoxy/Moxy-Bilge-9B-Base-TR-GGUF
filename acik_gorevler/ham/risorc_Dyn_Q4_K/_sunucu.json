@@ -1,0 +1,19 @@
+{
+ "model_path": "risorc-Bilge-9B-Dyn-Q4_K.gguf",
+ "n_ctx": 1536,
+ "build": "b1-3118aea",
+ "ornekleme": {
+  "temperature": 0.0,
+  "top_k": 1,
+  "top_p": 1.0,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "dry_multiplier": 0.0,
+  "xtc_probability": 0.0,
+  "typical_p": 1.0,
+  "seed": 1234,
+  "cache_prompt": true
+ }
+}

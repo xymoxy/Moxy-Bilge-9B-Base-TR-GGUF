@@ -1,0 +1,12 @@
+veri_ham/
+veri/
+indirilen/
+metin/
+sonuclar/q8-logits.bin
+gorevler/
+*.gguf
+*.bin
+ilerleme.log
+sunucu_*.log
+sha_*.txt
+__pycache__/

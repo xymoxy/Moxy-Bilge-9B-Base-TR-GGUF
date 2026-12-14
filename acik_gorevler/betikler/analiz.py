@@ -220,10 +220,12 @@ open(f"{KOK}/tablolar.md", "a").write("\n".join(L2) + "\n")
 print("\n".join(L2))
 
 # ---------- Benzer boyuttaki dosyaların birbirleriyle eşleştirilmiş karşılaştırması ----------
-# Boyutlar (GB): Moxy_6G 6.07, risorc_Dyn_Q4_K 6.07; Moxy_Q4 5.51, Q4_K_M'ler 5.53-5.67, IQ4_XS 5.00, Q4_0 5.25
+# Boyutlar (GB): Moxy_6G 6.07, risorc_Dyn_Q4_K 6.07; Moxy_Q4 5.51, Q4_K_M'ler 5.53-5.67, IQ4_XS 5.00, Q4_0 5.25;
+# Moxy_5G 5.00, Moxy_4G 4.25, Pinn_IQ3_M 4.25
 CIFTLER = [("Moxy_6G", "risorc_Dyn_Q4_K"), ("Moxy_Q4", "Yimila_Q4_K_M"), ("Moxy_Q4", "SBC_Q4_K_M"),
            ("Moxy_Q4", "Yimila_IQ4_XS"), ("Moxy_Q4", "BEG19_Q4_K_M"), ("Moxy_Q4", "risorc_Q4_0"),
-           ("Moxy_Q4", "rabitrabi_uyumlu_Q4_K_M"), ("Moxy_6G", "Moxy_Q4")]
+           ("Moxy_Q4", "rabitrabi_uyumlu_Q4_K_M"), ("Moxy_6G", "Moxy_Q4"),
+           ("Moxy_5G", "Yimila_IQ4_XS"), ("Moxy_4G", "Pinn_IQ3_M"), ("Moxy_Q4", "Moxy_5G"), ("Moxy_5G", "Moxy_4G")]
 L3 = ["\n### Benzer boyuttaki dosyalar: A − B (eşleştirilmiş bootstrap, %95 GA)\n",
       "KL farkı negatifse A base'e daha yakın. Doğruluk farkı pozitifse A daha iyi.\n",
       "| A | B | KL TR farkı ×1000 | KL EN farkı ×1000 | Genel doğruluk farkı (puan) |", "|---|---|---|---|---|"]

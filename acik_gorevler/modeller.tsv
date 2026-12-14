@@ -9,3 +9,6 @@ rabitrabi_uyumlu_Q4_K_M	rabitrabi/rabitrabi-Bilge-9B-GGUF	rabitrabi-Bilge-9B-uyu
 BEG19_Q4_K_M	BEG19/BEG19-Bilge-9B-Base-GGUF	BEG19-Bilge-9B-Base-Q4_K_M.gguf
 Moxy_Q4	yerel	Moxy-Bilge-9B-Base-TR-Q4.gguf
 Kagan_Q4_K_M	salihyesil59/Kagan-Bilge-9B-GGUF	Kagan-Bilge-9B-Q4_K_M.gguf
+Moxy_5G	yerel	Moxy-Bilge-9B-Base-TR-5G.gguf
+Moxy_4G	yerel	Moxy-Bilge-9B-Base-TR-4G.gguf
+Pinn_IQ3_M	tolgaeskii/Pinn-Bilge-9B-GGUF	Pinn-Bilge-9B-IQ3_M.gguf

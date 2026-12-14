@@ -6,7 +6,8 @@ HAM = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ham")
 TASKS = [("arc_label", "ARC-TR (harf)", 1172), ("hs_cloze", "HellaSwag-TR (metin)", 1554),
          ("hs_label", "HellaSwag-TR (harf)", 1554), ("piqa_cloze", "PIQA-TR (metin)", 1838),
          ("piqa_label", "PIQA-TR (harf)", 1838), ("gsm", "GSM8K-TR (doğrudan)", 1319)]
-MODELS = ["Q8", "6G", "Q4"]
+MODELS = ["Q8", "6G", "Q4", "5G", "4G"]
+COMPARED = MODELS[1:]  # Q8 referansa göre fark sütunları
 
 
 def per_item(model, task):
@@ -39,7 +40,7 @@ def mcnemar_exact(b, c):
     return min(1.0, 2 * tail)
 
 
-rows = ["| Görev | Soru | " + " | ".join(MODELS) + " | 6G − Q8 (p) | Q4 − Q8 (p) |", "|---|---:|" + "---:|" * len(MODELS) + "---|---|"]
+rows = ["| Görev | Soru | " + " | ".join(MODELS) + " | " + " | ".join(f"{m} − Q8 (p)" for m in COMPARED) + " |", "|---|---:|" + "---:|" * len(MODELS) + "---|" * len(COMPARED)]
 averages = {m: [] for m in MODELS}
 for task, label, expected in TASKS:
     data = {m: per_item(m, task) for m in MODELS}
@@ -52,7 +53,7 @@ for task, label, expected in TASKS:
             cells.append(f"{100 * sum(d) / len(d):.2f}")
             averages[m].append((task, 100 * sum(d) / len(d)))
     diffs = []
-    for m in ["6G", "Q4"]:
+    for m in COMPARED:
         a, ref = data[m], data["Q8"]
         if a is None or ref is None or len(a) != expected or len(ref) != expected:
             diffs.append("—")
